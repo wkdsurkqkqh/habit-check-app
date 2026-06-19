@@ -1,0 +1,133 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f5f7;
+  color: #222;
+}
+
+.app {
+  width: 90%;
+  max-width: 520px;
+  margin: 60px auto;
+  padding: 28px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 28px;
+}
+
+header p {
+  margin: 0;
+  color: #666;
+}
+
+.input-section {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 28px;
+}
+
+#habitInput {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+#addButton {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 10px;
+  background: #2f80ed;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#addButton:hover {
+  background: #1c6ed6;
+}
+
+.list-section h2 {
+  margin: 0 0 12px;
+  font-size: 20px;
+}
+
+#habitList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.habit-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  margin-bottom: 10px;
+  background: #f8f9fa;
+  border-radius: 10px;
+}
+
+.habit-name {
+  flex: 1;
+  font-size: 16px;
+}
+
+.habit-item.done .habit-name {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.check-button,
+.delete-button {
+  border: none;
+  border-radius: 8px;
+  padding: 8px 10px;
+  cursor: pointer;
+}
+
+.check-button {
+  background: #27ae60;
+  color: white;
+}
+
+.delete-button {
+  background: #eb5757;
+  color: white;
+}
+
+#emptyMessage {
+  text-align: center;
+  color: #777;
+  margin-top: 20px;
+}
+
+@media (max-width: 480px) {
+  .app {
+    margin: 30px auto;
+    padding: 20px;
+  }
+
+  .input-section {
+    flex-direction: column;
+  }
+
+  #addButton {
+    width: 100%;
+  }
+}

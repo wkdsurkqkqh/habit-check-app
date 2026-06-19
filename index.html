@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>습관 체크 앱</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>습관 체크 앱</h1>
+      <p>오늘 실천한 습관을 체크해 보세요.</p>
+    </header>
+
+    <section class="input-section">
+      <input
+        id="habitInput"
+        type="text"
+        placeholder="예: 물 2L 마시기"
+        autocomplete="off"
+      />
+      <button id="addButton">추가</button>
+    </section>
+
+    <section class="list-section">
+      <h2>나의 습관 목록</h2>
+      <ul id="habitList"></ul>
+      <p id="emptyMessage">아직 등록된 습관이 없습니다.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
